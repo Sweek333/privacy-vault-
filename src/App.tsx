@@ -286,8 +286,9 @@ export default function App() {
         </motion.div>
       </main>
 
-      <footer className="border-t border-zinc-800/60 mt-16 py-8 text-center text-zinc-600 text-xs">
-        Privacy Vault — a curated directory of privacy & security tools.
+      <footer className="border-t border-zinc-800/60 mt-16 py-8 text-center text-zinc-600 text-xs space-y-1">
+        <p>Privacy Vault — a curated directory of privacy & security tools.</p>
+        <p>Developed by <span className="text-zinc-400 font-medium">M0kss</span></p>
       </footer>
     </div>
   );
